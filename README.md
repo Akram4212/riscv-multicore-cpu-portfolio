@@ -35,7 +35,7 @@ The multicore design achieved a 1.19× speedup over the sequential cached pipeli
 
 ## Full Report
 
-See: `docs/Multicore_RISC-V_CPU_Final_Report.pdf`
+[Read the full report](docs/Multicore_RISC-V_CPU_Final_Report.pdf) for architecture diagrams, evaluation methodology, and performance results.
 
 ## License
 
